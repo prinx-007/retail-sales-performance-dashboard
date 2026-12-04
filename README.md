@@ -22,22 +22,18 @@ Microsoft Excel | PivotTables | PivotCharts | Slicers | KPI Cards | Interactive 
 ## Dashboard Pages
 1. **Sales Overview** – Overall sales, profit, orders, quantity, and sales trends.
 2. **Product & Profit Analysis** – Product performance, payment distribution, category profitability, and state-wise profit.
-3. **Sales Distribution & Performance** – Further analysis of sales and business performance.
 
 ## Dashboard Preview
 
 ### Sales Overview
-![Sales Overview](sales over view page 1)
+![Sales Overview](sales/over/view)
 
 ### Product & Profit Analysis
-![Product & Profit Analysis](Screenshots/Dashboard_2.png)
+![Product & Profit Analysis](product/profit/Analysis)
 
-### Sales Distribution & Performance
-![Sales Distribution & Performance](Screenshots/Dashboard_3.png)
 
 ## Project Files
-- `README.md` – Project documentation.
-- `Screenshots/` – Dashboard preview images.
+
 
 **Note:** The Excel workbook is not included in this public repository. Dashboard screenshots are provided for viewing purposes.
 
