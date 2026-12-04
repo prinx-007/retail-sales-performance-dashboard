@@ -27,7 +27,7 @@ Microsoft Excel | PivotTables | PivotCharts | Slicers | KPI Cards | Interactive 
 ## Dashboard Preview
 
 ### Sales Overview
-![Sales Overview](Screenshots/Dashboard_1.png)
+![Sales Overview](sales over view page 1)
 
 ### Product & Profit Analysis
 ![Product & Profit Analysis](Screenshots/Dashboard_2.png)
