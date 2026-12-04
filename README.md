@@ -32,9 +32,5 @@ Microsoft Excel | PivotTables | PivotCharts | Slicers | KPI Cards | Interactive 
 ![Product & Profit Analysis](<Product & Profit Analysis>)
 
 
-## Project Files
-
-
-**Note:** The Excel workbook is not included in this public repository. Dashboard screenshots are provided for viewing purposes.
 
 
